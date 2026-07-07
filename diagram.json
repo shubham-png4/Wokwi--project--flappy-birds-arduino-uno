@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": -82.06, "left": 9.92, "attrs": {} },
+    { "type": "board-ssd1306", "id": "oled1", "top": 155.13, "left": 171.48, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 87.43,
+      "left": 337.03,
+      "attrs": { "color": "green" }
+    }
+  ],
+  "connections": [
+    [ "oled1:GND", "uno:GND.3", "black", [ "v-24.95", "h-20.46" ] ],
+    [ "uno:5V", "oled1:VCC", "red", [ "v32.1", "h47.82", "v3.26" ] ],
+    [ "oled1:SCL", "uno:A5", "green", [ "v-11.9", "h36.5" ] ],
+    [ "oled1:SDA", "uno:A4", "green", [ "v-36.37", "h16.88" ] ],
+    [ "btn1:2.l", "uno:GND.3", "green", [ "h-149.02", "v5.06" ] ],
+    [ "btn1:1.l", "uno:2", "green", [ "h-36.46", "v-184.89", "h-56.28" ] ]
+  ]
+}
